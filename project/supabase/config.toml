@@ -1,0 +1,5 @@
+[functions.sync-ical]
+verify_jwt = true
+
+[functions.export-ical]
+verify_jwt = false

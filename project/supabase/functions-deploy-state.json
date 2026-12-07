@@ -1,0 +1,13 @@
+{
+  "projectId": "73490190",
+  "functions": {
+    "export-ical": {
+      "hasChanged": false,
+      "hash": "cef612360070b535e2dcead81ca4a7e1b255b64eabac2c4c7c00b3dd5703167b"
+    },
+    "sync-ical": {
+      "hasChanged": false,
+      "hash": "a35ba4b3d65d4b07189a0de053553df617456dc7082b4f16c314e3e73aa6a6dc"
+    }
+  }
+}
